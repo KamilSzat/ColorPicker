@@ -1,0 +1,12 @@
+.App {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+.color-preview{
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+}
